@@ -1,0 +1,12 @@
+from collections import deque
+stack = deque()
+stack.append('a')
+stack.append('b')
+stack.append('c')
+print("initial stack")
+print(stack)
+print("\n Element pop from stack")
+print(stack.pop())
+print(stack.pop())
+# print(stack.pop())
+print(stack)

@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Saiju Barai | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<style>
+  /* Reset & base */
+  * {
+    margin: 0; padding: 0; box-sizing: border-box;
+  }
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: #e0e7ff;
+    line-height: 1.6;
+    min-height: 100vh;
+    scroll-behavior: smooth;
+  }
+  a {
+    color: #6366f1;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  a:hover {
+    color: #ec4899;
+  }
+  img {
+    max-width: 100%;
+    display: block;
+  }
+  /* Container */
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  /* Header */
+  header {
+    position: fixed;
+    width: 100%;
+    background: #1e293bcc;
+    backdrop-filter: saturate(180%) blur(20px);
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  }
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+  }
+  .logo {
+    font-weight: 700;
+    font-size: 28px;
+    background: linear-gradient(90deg, #6366f1, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    cursor: default;
+  }
+  .nav-links {
+    display: flex;
+    gap: 30px;
+  }
+  .nav-links a {
+    font-weight: 600;
+    font-size: 16px;
+    position: relative;
+  }
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #ec4899;
+    left: 0;
+    bottom: -6px;
+    transition: width 0.3s ease;
+  }
+  .nav-links a:hover::after {
+    width: 100%;
+  }
+  .nav-socials {
+    display: flex;
+    gap: 20px;
+    margin-left: 20px;
+  }
+  .nav-socials a {
+    font-size: 20px;
+    color: #94a3b8;
+    transition: color 0.3s ease;
+  }
+  .nav-socials a:hover {
+    color: #ec4899;
+  }
+  /* Hero Section */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 60px;
+    gap: 60px;
+    flex-wrap: wrap;
+  }
+  .hero-left, .hero-right {
+    flex: 1 1 400px;
+  }
+  .hero-left {
+    text-align: center;
+  }
+  .profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid #ec4899;
+    box-shadow: 0 0 30px #ec4899aa;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  .profile-pic:hover {
+    transform: scale(1.05);
+  }
+  .upload-label {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #94a3b8;
+    cursor: pointer;
+    user-select: none;
+  }
+  #profileUpload {
+    display: none;
+  }
+  .hero-right h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    line-height: 1.1;
+  }
+  .gradient-text {
+    background: linear-gradient(90deg, #6366f1, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .hero-right p.subtitle {
+    font-size: 1.2rem;
+    color: #94a3b8;
+    margin-bottom: 20px;
+  }
+  .hero-right p.description {
+    font-size: 1rem;
+    max-width: 480px;
+    margin-bottom: 30px;
+    color: #cbd5e1;
+  }
+  .btn-primary {
+    display: inline-block;
+    background: linear-gradient(90deg, #6366f1, #ec4899);
+    color: white;
+    padding: 14px 36px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    box-shadow: 0 8px 20px #ec4899aa;
+    transition: all 0.3s ease;
+  }
+  .btn-primary:hover {
+    box-shadow: 0 12px 30px #ec4899cc;
+    transform: translateY(-3px);
+  }
+  /* Sections */
+  section {
+    padding: 80px 0;
+  }
+  h2.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-align: center;
+    color: #e0e7ff;
+  }
+  h2.section-title i {
+    color: #ec4899;
+    margin-right: 10px;
+  }
+  /* Skills Grid */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 30px;
+  }
+  .skill-card {
+    background: #1e293b;
+    border-radius: 20px;
+    padding: 30px 25px;
+    box-shadow: 0 8px 20px #00000080;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px #ec4899cc;
+  }
+  .skill-icon {
+    font-size: 40px;
+    color: #ec4899;
+    margin-bottom: 20px;
+  }
+  .skill-name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .skill-desc {
+    font-size: 1rem;
+    color: #94a3b8;
+    line-height: 1.4;
+  }
+  /* Projects */
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 30px;
+  }
+  .project-card {
+    background: #1e293b;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px #00000080;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  .project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px #6366f1cc;
+  }
+  .project-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+  .project-content {
+    padding: 20px;
+    flex-grow: 1;
+  }
+  .project-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #ec4899;
+  }
+  .project-desc {
+    font-size: 1rem;
+    color: #94a3b8;
+    margin-bottom: 15px;
+  }
+  .project-links a {
+    margin-right: 15px;
+    font-size: 1.2rem;
+    color: #6366f1;
+    transition: color 0.3s ease;
+  }
+  .project-links a:hover {
+    color: #ec4899;
+  }
+  /* Education */
+  .education-card {
+    background: #1e293b;
+    border-radius: 20px;
+    padding: 30px 25px;
+    max-width: 700px;
+    margin: 0 auto;
+    box-shadow: 0 8px 20px #00000080;
+  }
+  .education-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #ec4899;
+  }
+  .education-details p {
+    font-size: 1rem;
+    color: #94a3b8;
+    margin-bottom: 8px;
+  }
+  /* Contact */
+  .contact-section {
+    text-align: center;
+  }
+  .contact-section p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #94a3b8;
+  }
+  .contact-links a {
+    display: inline-block;
+    margin: 0 15px;
+    font-size: 2rem;
+    color: #6366f1;
+    transition: color 0.3s ease;
+  }
+  .contact-links a:hover {
+    color: #ec4899;
+  }
+  /* Footer */
+  footer {
+    background: #111827;
+    text-align: center;
+    padding: 20px 0;
+    color: #64748b;
+    font-size: 0.9rem;
+  }
+  /* Chatbot Button & Window */
+  .chatbot-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #6366f1, #ec4899);
+    border-radius: 50%;
+    box-shadow: 0 8px 24px #6366f1b3;
+    color: #fff;
+    font-size: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 1100;
+    transition: box-shadow 0.3s ease;
+  }
+  .chatbot-btn:hover {
+    box-shadow: 0 12px 30px #ec4899cc;
+  }
+  .chatbot-window {
+    display: none;
+    position: fixed;
+    bottom: 100px;
+    right: 30px;
+    width: 350px;
+    max-width: 90vw;
+    height: 450px;
+    background: #1e293bdd;
+    border-radius: 28px;
+    box-shadow: 0 16px 40px #22252ecc;
+    z-index: 1101;
+    padding: 20px 20px 10px 20px;
+    flex-direction: column;
+    border: 1px solid rgba(255,255,255,0.15);
+    display: flex;
+  }
+  .chatbot-header {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #cbd5e1;
+    position: relative;
+    user-select: none;
+  }
+  .chatbot-close {
+    position: absolute;
+    right: 18px;
+    top: 0;
+    font-size: 28px;
+    cursor: pointer;
+    color: #94a3b8;
+    user-select: none;
+  }
+  .chatbot-messages {
+    margin-top: 18px;
+    flex: 1 1 auto;
+    overflow-y: auto;
+    font-size: 15px;
+    color: #ededed;
+    padding-right: 12px;
+    display: flex;
+    flex-direction: column;
+  }
+  .bot-msg-bubble, .user-msg-bubble {
+    max-width: 75%;
+    margin: 10px 0;
+    padding: 10px 16px;
+    border-radius: 18px;
+    word-break: break-word;
+  }
+  .bot-msg-bubble {
+    background: #22223b;
+    color: #cbd5e1;
+    align-self: flex-start;
+  }
+  .user-msg-bubble {
+    background: #6366f1;
+    color: #fff;
+    align-self: flex-end;
+    text-align: right;
+  }
+  .typing-indicator {
+    font-size: 13px;
+    color: #94a3b8;
+    font-style: italic;
+    margin-bottom: 10px;
+  }
+  .chatbot-input-area {
+    display: flex;
+    margin-top: 8px;
+    gap: 10px;
+  }
+  .chatbot-input {
+    flex: 1 1 auto;
+    border-radius: 16px;
+    background: #1a2335;
+    border: 1px solid #6366f1;
+    padding: 10px 16px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #fff;
+  }
+  .chatbot-send {
+    background: linear-gradient(90deg, #6366f1, #ec4899);
+    color: white;
+    border: none;
+    border-radius: 16px;
+    padding: 0 22px;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+  }
+  .chatbot-send:hover {
+    background: linear-gradient(90deg, #ec4899, #6366f1);
+  }
+  /* Responsive */
+  @media (max-width: 900px) {
+    .hero {
+      flex-direction: column;
+      padding-top: 120px;
+      gap: 40px;
+    }
+    .hero-left, .hero-right {
+      flex: 1 1 100%;
+      text-align: center;
+    }
+    .hero-right p.description {
+      max-width: 100%;
+    }
+  }
+  @media (max-width: 600px) {
+    .nav-links {
+      display: none;
+    }
+    .nav-socials {
+      margin-left: 0;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">SB</div>
+      <div class="nav-links">
+        <a href="#about"><i class="fas fa-user"></i> About</a>
+        <a href="#skills"><i class="fas fa-tools"></i> Skills</a>
+        <a href="#projects"><i class="fab fa-project-diagram"></i> Projects</a>
+        <a href="#education"><i class="fas fa-graduation-cap"></i> Education</a>
+        <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+      </div>
+      <div class="nav-socials">
+        <a href="https://github.com/" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero container" id="about">
+  <div class="hero-left">
+    <img src="https://via.placeholder.com/180x180?text=Profile" alt="Saiju Barai" class="profile-pic" id="profilePic" />
+    <label for="profileUpload" class="upload-label" title="Upload your profile photo">
+      <i class="fas fa-upload"></i> Change Photo
+    </label>
+    <input type="file" id="profileUpload" accept="image/*" />
+  </div>
+  <div class="hero-right">
+    <h1>Saiju <span class="gradient-text">Barai</span></h1>
+    <p class="subtitle">Data Analyst</p>
+    <p class="description">
+      B.Tech in Computer Science & Engineering from JNTUK.<br />
+      Transforming complex data into actionable insights through powerful visualizations and robust software solutions.
+    </p>
+    <a href="#contact" class="btn-primary">Get in Touch</a>
+  </div>
+</section>
+
+<section id="skills" class="container">
+  <h2 class="section-title"><i class="fas fa-tools"></i> Technical <span class="gradient-text">Skills</span></h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-icon"><i class="fab fa-python"></i></div>
+      <h3 class="skill-name">Python</h3>
+      <p class="skill-desc">Data analysis, automation, and backend development with Django and Flask.</p>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon"><i class="fab fa-java"></i></div>
+      <h3 class="skill-name">Java</h3>
+      <p class="skill-desc">Enterprise application development with Spring Boot and Android development.</p>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon"><i class="fab fa-html5"></i></div>
+      <h3 class="skill-name">Web Development</h3>
+      <p class="skill-desc">Creating responsive and interactive web interfaces with modern frameworks.</p>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon"><i class="fas fa-chart-bar"></i></div>
+      <h3 class="skill-name">Power BI</h3>
+      <p class="skill-desc">Designing interactive dashboards and business intelligence solutions.</p>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon

@@ -1,0 +1,569 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "ReverseLeftHalfPyramid",
+      "request": "launch",
+      "mainClass": "ReverseLeftHalfPyramid",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "ArmstrongAnyDigit",
+      "request": "launch",
+      "mainClass": "ArmstrongAnyDigit",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "ArrayUserInput",
+      "request": "launch",
+      "mainClass": "ArrayUserInput",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "ArrayUserInput",
+      "request": "launch",
+      "mainClass": "java.array.ArrayUserInput",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "LargestNumber",
+      "request": "launch",
+      "mainClass": "LargestNumber",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "ArmstrongNumber",
+      "request": "launch",
+      "mainClass": "ArmstrongNumber",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "Array1D",
+      "request": "launch",
+      "mainClass": "Array1D",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "factorial",
+      "request": "launch",
+      "mainClass": "factorial",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "BinaryTree",
+      "request": "launch",
+      "mainClass": "BinaryTree",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "Rectangle",
+      "request": "launch",
+      "mainClass": "Rectangle",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "GarbageCollection",
+      "request": "launch",
+      "mainClass": "GarbageCollection",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "stack",
+      "request": "launch",
+      "mainClass": "stack",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "rightAngledTriangle",
+      "request": "launch",
+      "mainClass": "rightAngledTriangle",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "NameCaseConverter",
+      "request": "launch",
+      "mainClass": "NameCaseConverter",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "Case",
+      "request": "launch",
+      "mainClass": "Case",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "CLL",
+      "request": "launch",
+      "mainClass": "CLL",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "CircularLinkedList",
+      "request": "launch",
+      "mainClass": "CircularLinkedList",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "exampe",
+      "request": "launch",
+      "mainClass": "exampe",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "ex",
+      "request": "launch",
+      "mainClass": "ex",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "LinkedList1",
+      "request": "launch",
+      "mainClass": "LinkedList1",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "Throw",
+      "request": "launch",
+      "mainClass": "Throw",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "Throw",
+      "request": "launch",
+      "mainClass": "java.array.Throw",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "ExceptionHandling",
+      "request": "launch",
+      "mainClass": "ExceptionHandling",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "HashMapTest",
+      "request": "launch",
+      "mainClass": "HashMapTest",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "HashSetInt",
+      "request": "launch",
+      "mainClass": "HashSetInt",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "HashSetTest",
+      "request": "launch",
+      "mainClass": "HashSetTest",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "ArrayListInt",
+      "request": "launch",
+      "mainClass": "ArrayListInt",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "ArrayListTest",
+      "request": "launch",
+      "mainClass": "ArrayListTest",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "ArrayList",
+      "request": "launch",
+      "mainClass": "ArrayList",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "ArraySet",
+      "request": "launch",
+      "mainClass": "ArraySet",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "RangeOfDataTypes",
+      "request": "launch",
+      "mainClass": "RangeOfDataTypes",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "Aggregation",
+      "request": "launch",
+      "mainClass": "Aggregation",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "TestAggregation",
+      "request": "launch",
+      "mainClass": "TestAggregation",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "SecondLargeset1",
+      "request": "launch",
+      "mainClass": "SecondLargeset1",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "SecondLargestNumber",
+      "request": "launch",
+      "mainClass": "SecondLargestNumber",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "reverse1",
+      "request": "launch",
+      "mainClass": "reverse1",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "Reverse",
+      "request": "launch",
+      "mainClass": "Reverse",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "finaltest",
+      "request": "launch",
+      "mainClass": "finaltest",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "Abstraction",
+      "request": "launch",
+      "mainClass": "Abstraction",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "RunTimePoly",
+      "request": "launch",
+      "mainClass": "RunTimePoly",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "Interface1",
+      "request": "launch",
+      "mainClass": "Interface1",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "Interface",
+      "request": "launch",
+      "mainClass": "Interface",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "SingleInheritance",
+      "request": "launch",
+      "mainClass": "SingleInheritance",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "MLInheritance",
+      "request": "launch",
+      "mainClass": "MLInheritance",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "Inheritance",
+      "request": "launch",
+      "mainClass": "Inheritance",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "faces",
+      "request": "launch",
+      "mainClass": "faces",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "SwapByVar",
+      "request": "launch",
+      "mainClass": "SwapByVar",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "swaping",
+      "request": "launch",
+      "mainClass": "swaping",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "swap",
+      "request": "launch",
+      "mainClass": "swap",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "Static",
+      "request": "launch",
+      "mainClass": "Static",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "example",
+      "request": "launch",
+      "mainClass": "example",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "MainOverloading",
+      "request": "launch",
+      "mainClass": "MainOverloading",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "MethodOverloading",
+      "request": "launch",
+      "mainClass": "MethodOverloading",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "SplitTest",
+      "request": "launch",
+      "mainClass": "SplitTest",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "constructor",
+      "request": "launch",
+      "mainClass": "constructor",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "string",
+      "request": "launch",
+      "mainClass": "string",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "Palindrome",
+      "request": "launch",
+      "mainClass": "Palindrome",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "palindrome",
+      "request": "launch",
+      "mainClass": "palindrome",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "dowhile",
+      "request": "launch",
+      "mainClass": "dowhile",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "week",
+      "request": "launch",
+      "mainClass": "week",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "sum",
+      "request": "launch",
+      "mainClass": "sum",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "pattern10",
+      "request": "launch",
+      "mainClass": "pattern10",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "pattern1",
+      "request": "launch",
+      "mainClass": "Patterns.pattern1",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "pattern9",
+      "request": "launch",
+      "mainClass": "pattern9",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "pattern8",
+      "request": "launch",
+      "mainClass": "pattern8",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "pattern7",
+      "request": "launch",
+      "mainClass": "pattern7",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "name": "(gdb) Bash on Windows Attach",
+      "type": "cppdbg",
+      "request": "attach",
+      "program": "enter program name, for example ${workspaceFolder}/a.exe",
+      "processId": "${command:pickRemoteProcess}",
+      "pipeTransport": {
+        "debuggerPath": "/usr/bin/gdb",
+        "pipeProgram": "${env:windir}\\system32\\bash.exe",
+        "pipeArgs": [
+          "-c"
+        ],
+        "pipeCwd": ""
+      },
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        },
+        {
+          "description": "Set Disassembly Flavor to Intel",
+          "text": "-gdb-set disassembly-flavor intel",
+          "ignoreFailures": true
+        }
+      ]
+    },
+    {
+      "type": "java",
+      "name": "pattern6",
+      "request": "launch",
+      "mainClass": "pattern6",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "pattern5",
+      "request": "launch",
+      "mainClass": "pattern5",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "pattern4",
+      "request": "launch",
+      "mainClass": "pattern4",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "pattern1",
+      "request": "launch",
+      "mainClass": "pattern1",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "pattern3",
+      "request": "launch",
+      "mainClass": "pattern3",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "pattern2",
+      "request": "launch",
+      "mainClass": "pattern2",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "t1",
+      "request": "launch",
+      "mainClass": "t1",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "type": "java",
+      "name": "t1",
+      "request": "launch",
+      "mainClass": "java.t1",
+      "projectName": "VSC_759caf6e"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/VSC/vsc",
+      "program": "c:/VSC/vsc/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
